@@ -4,6 +4,11 @@ It wants to be as small and light as possible to be able to run it alongside oct
 
 Some screenshots to have an idea what the project looks like:
 
+[[images/screenshots/mainscreen.jpg]]
+[[images/screenshots/statusscreen.jpg]]
+[[images/screenshots/tunescreen.jpg]]
+[[images/screenshots/filesscreen.jpg]]
+[[images/screenshots/movescreen.jpg]]
 
 The project is in alpha stage:
 * It can be build and runs
