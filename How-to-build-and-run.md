@@ -5,6 +5,7 @@
 * boost
 * cpprestsdk
 * OpenSSL
+* X-server
 
 2. Clone the repository
 
