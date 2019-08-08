@@ -1,0 +1,33 @@
+1. Dependencies need to be installed:
+* cmake
+* gtkmm-3.0
+* libconfig++
+* boost
+* cpprestsdk
+* OpenSSL
+
+2. Clone the repository
+
+`git clone https://github.com/dav991/octotouch.git`
+
+`cd octotouch`
+
+3. Create a build directory and run cmake
+
+`mkdir build`
+
+`cd build`
+
+`cmake .. `
+
+`make`
+
+4. Run the program.
+
+If you build it on the raspberry pi  with the touchscreen connected without the window manager started use:
+
+`./start_xinit.sh`
+
+If you build it on a linux machine just to have a look or you are in a window manager on the raspberry pi run the binary directly:
+
+'./octotouch'
