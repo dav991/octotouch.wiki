@@ -23,7 +23,11 @@
 
 `make`
 
-4. Run the program.
+4. Edit octotouch.cfg
+
+You will need to put the hostname of the octoprint instance, the api key, the snapshot url and the display resolution in the octotouch.cfg from the build folder.
+
+5. Run the program.
 
 If you build it on the raspberry pi  with the touchscreen connected without the window manager started use:
 
