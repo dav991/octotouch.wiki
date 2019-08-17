@@ -3,7 +3,7 @@
 * gtkmm-3.0
 * libconfig++
 * boost
-* cpprestsdk (You will need the latest version from https://github.com/microsoft/cpprestsdk. The version available in repos is an older one that doesn't allow the threadpool size to be set.)
+* cpprestsdk (On raspbian the version repository is new enough to be used directly. On other linux distros need the latest version from https://github.com/microsoft/cpprestsdk. The version available in repos is an older one that doesn't allow the threadpool size to be set).
 * OpenSSL
 * X-server
 
